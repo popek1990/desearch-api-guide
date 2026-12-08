@@ -96,6 +96,7 @@ the whole run. Decide the number of posts per author before you start.
 | Option | Price | Notes |
 |---|---|---|
 | Desearch | 0.15 USD / 1000 posts | our main one; archive depth not described |
+| Grok (xAI Responses API, `x_search` tool) | 0.07–0.23 USD per query (model + search) | LLM-curated posts, semantic search; ~70× more expensive and ~10× slower than Desearch in our test, 3 of 23 posts outside the window. See [GROK-VS-DESEARCH.md](GROK-VS-DESEARCH.md) (2026-12-08) |
 | Official X API (pay-per-use) | 0.005 USD / post, 0.010 USD / user | ~33× more expensive; full archive since 2006, `has:cashtags` operator, up to 3 M reads/month (https://docs.x.com/x-api/getting-started/pricing) |
 | twitterapi.io | 0.15 USD / 1000, min. 0.00015 USD / call | `untested`; backup if Desearch fails (https://twitterapi.io/pricing) |
 | FxTwitter | 0 USD | whether a post exists, and the newest posts; batches of ~20, random 404s, no guarantees (https://docs.fxembed.com/api/introduction). Influencer-tracker test: timeline `/2/profile/<account>/statuses` gives ~780 newest posts (the same ceiling as `user/posts`), ~40 % of answers are random 404s, misses 0–0.7 % of posts compared with Desearch |

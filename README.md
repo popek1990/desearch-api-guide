@@ -19,6 +19,7 @@ desearch-api-guide/
 ├── README.md       this file: what is where
 ├── API.md          all 13 API families: endpoints, pricing, billing, errors, SDKs, MCP
 ├── X-SEARCH.md     X (Twitter) search in practice: our measurements, query pitfalls, real costs, risks
+├── GROK-VS-DESEARCH.md  paid side-by-side test: Desearch vs Grok (xAI x_search) for X research
 ├── USECASES.md     how we use Desearch for crypto research, and ideas for the rest of the API
 └── CHANGELOG.md    what changed at Desearch, with dates (docs and @desearch_ai posts)
 ```
@@ -27,6 +28,7 @@ desearch-api-guide/
 |---|---|---|
 | [API.md](API.md) | see everything Desearch offers and what each call costs | 2026-11-25 |
 | [X-SEARCH.md](X-SEARCH.md) | search X reliably: operators, date windows, false zeros, what you are really billed | 2026-11-25 |
+| [GROK-VS-DESEARCH.md](GROK-VS-DESEARCH.md) | choose between Desearch and Grok (xAI `x_search`) for X posts in LLM reports: cost, speed, quality | 2026-12-08 |
 | [USECASES.md](USECASES.md) | get ideas for crypto: project research, alerts, influencer track records, listings | 2026-11-25 |
 | [CHANGELOG.md](CHANGELOG.md) | know what is new since you last looked | 2026-11-25 |
 
